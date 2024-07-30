@@ -36,12 +36,12 @@ ssh-keygen -t rsa -C "自己的邮箱"
 
 SSH文件存放在C:/User/用户/.ssh下，id_rsa为私钥，id_rsa.pub为公钥。
 
-![image-20240730174816673](../../file_pic/image-20240730174816673.png)
+![](https://s2.loli.net/2024/07/30/63eIZv5DAGBSwYz.png)
 
 4. **github配置SSH**
    打开id_rsa.pub文件，全选，复制全文
 
-![image-20240730175108035](../../file_pic/image-20240730175108035.png)
+![](https://s2.loli.net/2024/07/30/6MHylq4wknahYt1.png)
 
 登录github，进入Settings，再点击里面的SSH and GPG KEYS ==> New SSH key
 
@@ -53,7 +53,7 @@ SSH文件存放在C:/User/用户/.ssh下，id_rsa为私钥，id_rsa.pub为公钥
 ssh -T git@github.com
 ```
 
-![image-20240730175344412](../../file_pic/image-20240730175344412.png)
+![](https://s2.loli.net/2024/07/30/EgFM3kGJ5RbH98m.png)
 
 
 
@@ -177,7 +177,7 @@ git push
 git remote add origin 
 ```
 
-![image-20240730183251750](../../file_pic/image-20240730183251750.png)
+![](https://s2.loli.net/2024/07/30/LZyH6Vtji5sMUBq.png)
 
 此处我已经创建
 
