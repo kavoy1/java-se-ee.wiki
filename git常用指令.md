@@ -1,3 +1,7 @@
+---
+typora-copy-images-to: upload
+---
+
 # 初始使用指南
 
 ## 生成（配置）SSH
