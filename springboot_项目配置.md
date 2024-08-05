@@ -32,9 +32,12 @@ mybatis.configuration.use-generated-keys=true
 mybatis.configuration.default-statement-timeout=25
 ```
 
+```
+#如果您的Mapper XML文件不在标准的src/main/resources目录下，或者您想指定一个模式来包含多个文件，可以指定它们的路径
+mybatis.mapper-locations=classpath:/com.fxy.mapper/stuMapper.xml
+```
 
-
-
+![image-20240805144347943](https://s2.loli.net/2024/08/05/X4BIJ28mPS7gjtc.png)
 
 # XML映射文件
 
