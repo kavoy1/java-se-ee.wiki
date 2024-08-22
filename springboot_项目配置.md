@@ -22,7 +22,12 @@ spring.servlet.multipart.max-file-size=10MB
 spring.servlet.multipart.max-request-size=100MB
 ```
 
+
+
+
+
 ## MyBatis 配置
+
 ```
 #开启mybatis的驼峰命名自动映射开关
 mybatis.configuration.map-underscore-to-camel-case=true
@@ -309,3 +314,16 @@ mybatis.mapper-locations=classpath:/com.fxy.mapper/stuMapper.xml
     <version>2.3.3</version>
 </dependency>
 ```
+
+
+
+# 静态资源调用
+
+```
+        <!--访问静态资源-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-thymeleaf</artifactId>
+        </dependency>
+```
+
