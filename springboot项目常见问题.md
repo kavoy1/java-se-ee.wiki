@@ -121,3 +121,21 @@ public Result FileUpload(@RequestParam("file") MultipartFile file) throws Except
     }
 }
 ```
+
+
+
+# 写入配置文件如何调用
+
+## 1.在yml文件中配置
+
+![image-20240822173432343](https://s2.loli.net/2024/08/22/EcMJzWiuSOZewmD.png)
+
+
+
+## 2.创建实体类
+
+![image-20240822173705894](https://s2.loli.net/2024/08/22/CXAMejDJTocYHRE.png)
+
+### 3.自动注入
+
+![image-20240822173720884](https://s2.loli.net/2024/08/22/EypaJGzuXALUnFc.png)
