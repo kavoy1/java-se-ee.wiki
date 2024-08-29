@@ -8,7 +8,7 @@ typora-copy-images-to: upload
 
 git客户端安装后，如何和远程仓库，如github连接呢？
 
-本文使用SSH。生成（配置）SSH
+本文使用SSH。生成（配置）SSH.........
 
 1.  **用户名**
 
